@@ -7,7 +7,7 @@ public class Student1 {
         if (marks >= 35) {
             System.out.println("Student1 is Pass");
         } else {
-            System.out.println("Student1 is Fail");
+            System.out.println("Welcome to Student Management System");
         }
 
     }
